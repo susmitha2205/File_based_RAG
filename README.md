@@ -19,19 +19,19 @@ Users can upload documents (PDF, DOCX, PPT, images, text), index them, and gener
 ## Work Flow
 
 1. USER UPLOADS "requirements.pdf"
-   ↓
+   
 2. Browser → POST /upload (web_app.py)
-   ↓
+   
 3. web_app.py saves file to sample_data/
-   ↓
+   
 4. Calls rag.ingest_documents(force_reindex=True)
-   ↓
+   
 5. app.py orchestrates:
-   a. ingestion.py extracts text from PDF
-   b. chunking.py splits into 15 chunks
-   c. vector_store.py creates embeddings
-   d. FAISS indexes all chunks
-   ↓
+   i. ingestion.py extracts text from PDF
+   ii. chunking.py splits into 15 chunks
+   iii. vector_store.py creates embeddings
+   iv. FAISS indexes all chunks
+   
 6. Returns to browser: "Uploaded 1 file, indexed 15 chunks"
 
 ---
