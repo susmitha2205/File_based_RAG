@@ -16,23 +16,6 @@ Users can upload documents (PDF, DOCX, PPT, images, text), index them, and gener
 
 ---
 
-##  Project Structure
-
-groq_file_rag/
-├── app.py              # Main entry point
-├── ingestion.py        # File ingestion (PDF, text, images)
-├── chunking.py         # Text chunking logic
-├── vector_store.py     # Embeddings + FAISS
-├── retriever.py        # Hybrid retrieval + guards
-├── generator.py        # Groq LLM calls
-├── utils.py            # Utility functions
-├── requirements.txt    # Dependencies
-├── .env.example        # Environment template
-└── sample_data/        # Sample documents
-    ├── PRD_Signup.md
-    └── API_Spec.md
-
-
 # Tools & Technologies Used
 
 **Backend**
@@ -63,8 +46,8 @@ Git & GitHub
 ##  Setup Instructions
 
 **Clone the Repository**
-git clone https://github.com/<your-username>/File_based_RAG.git
-cd File_based_RAG
+git clone 
+cd File_based_RAG https://github.com/susmitha2205/File_based_RAG.git
 
 **Install Dependencies**
 pip install -r requirements.txt
