@@ -16,23 +16,42 @@ Users can upload documents (PDF, DOCX, PPT, images, text), index them, and gener
 
 ---
 
-# Tools & Technologies Used
+## Work Flow
 
-**Backend**
+1. USER UPLOADS "requirements.pdf"
+   ↓
+2. Browser → POST /upload (web_app.py)
+   ↓
+3. web_app.py saves file to sample_data/
+   ↓
+4. Calls rag.ingest_documents(force_reindex=True)
+   ↓
+5. app.py orchestrates:
+   a. ingestion.py extracts text from PDF
+   b. chunking.py splits into 15 chunks
+   c. vector_store.py creates embeddings
+   d. FAISS indexes all chunks
+   ↓
+6. Returns to browser: "Uploaded 1 file, indexed 15 chunks"
+
+---
+
+## Tools & Technologies Used
+
+### Backend
 
 Python 3.10
 Flask
 Flask-CORS
 
-
-**AI / ML**
+### AI / ML
 
 Groq-compatible LLMs
 Retrieval-Augmented Generation (RAG)
 OCR using Tesseract
 Document parsing
 
-**Frontend**
+### Frontend
 
 HTML5
 CSS3
@@ -44,14 +63,13 @@ PowerShell (Windows)
 Git & GitHub
 
 ##  Setup Instructions
-
-**Clone the Repository**
+### Clone the Repository
 git clone 
-cd File_based_RAG https://github.com/susmitha2205/File_based_RAG.git
+cd File_based_RAG https:/github.com/susmitha2205/File_based_RAG.git
 
-**Install Dependencies**
+### Install Dependencies
 pip install -r requirements.txt
 
-**How to Run the Application**
+### How to Run the Application
 python web_app.py
 Open in browser: http://localhost:5000
