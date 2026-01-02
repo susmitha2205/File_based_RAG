@@ -1,0 +1,805 @@
+
+<!-- SAVE THIS AS static/index.html -->
+<!-- Copy the complete HTML from the next message -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Test Case Generator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f7fa;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            background: white;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+        }
+        
+        .header p {
+            color: #666;
+            font-size: 15px;
+        }
+        
+        .query-section {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+        }
+        
+        .query-label {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 12px;
+            display: block;
+        }
+        
+        .query-input {
+            width: 100%;
+            padding: 16px 20px;
+            font-size: 15px;
+            border: 2px solid #e1e4e8;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            transition: all 0.2s;
+            font-family: inherit;
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .query-input:focus {
+            outline: none;
+            border-color: #5865f2;
+            box-shadow: 0 0 0 3px rgba(88, 101, 242, 0.1);
+        }
+        
+        .controls {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        
+        .btn {
+            padding: 12px 28px;
+            font-size: 15px;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .btn-primary {
+            background: #5865f2;
+            color: white;
+        }
+        
+        .btn-primary:hover:not(:disabled) {
+            background: #4752c4;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(88, 101, 242, 0.4);
+        }
+        
+        .btn-primary:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        .btn-secondary {
+            background: #f3f4f6;
+            color: #374151;
+        }
+        
+        .btn-secondary:hover {
+            background: #e5e7eb;
+        }
+        
+        .btn-upload {
+            background: #10b981;
+            color: white;
+        }
+        
+        .btn-upload:hover {
+            background: #059669;
+        }
+        
+        .settings {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            margin-left: auto;
+        }
+        
+        .setting {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .setting label {
+            font-size: 14px;
+            font-weight: 500;
+            color: #4b5563;
+        }
+        
+        .setting input[type="number"] {
+            width: 70px;
+            padding: 8px 12px;
+            border: 2px solid #e1e4e8;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+        
+        .example-queries {
+            padding-top: 20px;
+            border-top: 1px solid #e1e4e8;
+        }
+        
+        .example-label {
+            font-size: 14px;
+            color: #6b7280;
+            margin-bottom: 10px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        .example-query {
+            display: inline-block;
+            padding: 8px 14px;
+            margin: 4px;
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: #374151;
+        }
+        
+        .example-query:hover {
+            background: #5865f2;
+            color: white;
+            border-color: #5865f2;
+        }
+        
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 60px 40px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+        
+        .spinner {
+            border: 4px solid #f3f4f6;
+            border-top: 4px solid #5865f2;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .loading-text {
+            font-size: 16px;
+            color: #4b5563;
+            font-weight: 500;
+        }
+        
+        .results {
+            display: none;
+        }
+        
+        .metadata {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            margin-bottom: 25px;
+        }
+        
+        .metadata-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .metadata-item {
+            padding: 20px;
+            background: #f9fafb;
+            border-radius: 8px;
+            border-left: 4px solid #5865f2;
+        }
+        
+        .metadata-label {
+            font-size: 12px;
+            color: #6b7280;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .metadata-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+        
+        .test-cases-header {
+            background: white;
+            padding: 25px 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            margin-bottom: 20px;
+        }
+        
+        .test-cases-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+        
+        .test-case {
+            background: white;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 0;
+            margin-bottom: 20px;
+            transition: all 0.3s;
+            overflow: hidden;
+        }
+        
+        .test-case:hover {
+            border-color: #5865f2;
+            box-shadow: 0 4px 16px rgba(88, 101, 242, 0.15);
+        }
+        
+        .test-case-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 30px;
+            background: #f9fafb;
+            border-bottom: 2px solid #e5e7eb;
+        }
+        
+        .test-case-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1a1a1a;
+            flex: 1;
+        }
+        
+        .test-case-badges {
+            display: flex;
+            gap: 8px;
+        }
+        
+        .badge {
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .badge-positive {
+            background: #d1fae5;
+            color: #065f46;
+        }
+        
+        .badge-negative {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+        
+        .badge-boundary {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        
+        .badge-high {
+            background: #fce7f3;
+            color: #9f1239;
+        }
+        
+        .badge-medium {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+        
+        .badge-low {
+            background: #e0e7ff;
+            color: #3730a3;
+        }
+        
+        .test-case-body {
+            padding: 30px;
+        }
+        
+        .test-case-section {
+            margin-bottom: 24px;
+        }
+        
+        .test-case-section:last-child {
+            margin-bottom: 0;
+        }
+        
+        .section-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #5865f2;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .section-content {
+            color: #374151;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+        
+        .section-content ul,
+        .section-content ol {
+            padding-left: 24px;
+            margin: 0;
+        }
+        
+        .section-content li {
+            margin: 6px 0;
+            padding-left: 4px;
+        }
+        
+        .section-content code {
+            background: #f3f4f6;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            color: #1f2937;
+        }
+        
+        .test-data-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 12px;
+        }
+        
+        .test-data-item {
+            background: #f9fafb;
+            padding: 12px;
+            border-radius: 6px;
+            border-left: 3px solid #5865f2;
+        }
+        
+        .test-data-key {
+            font-size: 12px;
+            color: #6b7280;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        
+        .test-data-value {
+            font-size: 14px;
+            color: #1f2937;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .error {
+            background: #fef2f2;
+            color: #991b1b;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #dc2626;
+        }
+        
+        .error-title {
+            font-weight: 700;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+        
+        .warning {
+            background: #fffbeb;
+            color: #92400e;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #f59e0b;
+        }
+        
+        .assumptions-section {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            margin-top: 20px;
+        }
+        
+        .assumptions-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .assumptions-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .assumptions-list li {
+            padding: 12px;
+            margin: 8px 0;
+            background: #f9fafb;
+            border-left: 3px solid #f59e0b;
+            border-radius: 6px;
+            color: #374151;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 20px 10px;
+            }
+            
+            .header, .query-section, .test-cases-header {
+                padding: 20px;
+            }
+            
+            .test-case-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+            }
+            
+            .controls {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .settings {
+                margin-left: 0;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 RAG Test Case Generator</h1>
+            <p>AI-powered test case generation from your documents using Groq LLM</p>
+        </div>
+        
+        <div class="query-section">
+            <label class="query-label">What test cases do you need?</label>
+            <textarea 
+                class="query-input" 
+                id="queryInput" 
+                placeholder="E.g., Generate negative test cases for chart validation..."
+            ></textarea>
+            
+            <div class="controls">
+                <button class="btn btn-upload" id="uploadBtn" onclick="handleUpload()">
+                    📁 Upload Files
+                </button>
+                
+                <button class="btn btn-primary" id="generateBtn" onclick="generateTestCases()">
+                    ✨ Generate Test Cases
+                </button>
+                
+                <button class="btn btn-secondary" onclick="clearResults()">
+                    🗑️ Clear
+                </button>
+                
+                <div class="settings">
+                    <div class="setting">
+                        <label>Chunks:</label>
+                        <input type="number" id="topK" value="5" min="1" max="20">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="example-queries">
+                <div class="example-label">💡 Example queries:</div>
+                <span class="example-query" onclick="setQuery(this)">Create test cases for dashboard creation</span>
+                <span class="example-query" onclick="setQuery(this)">Generate negative test cases for chart validation</span>
+                <span class="example-query" onclick="setQuery(this)">Test cases for hotel search filters</span>
+                <span class="example-query" onclick="setQuery(this)">Edge cases for flight booking</span>
+            </div>
+        </div>
+        
+        <input type="file" id="fileInput" multiple style="display: none;" onchange="uploadFiles()">
+        
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p class="loading-text">Generating test cases with Groq AI...</p>
+        </div>
+        
+        <div class="results" id="results"></div>
+    </div>
+    
+    <script>
+        function setQuery(element) {
+            document.getElementById('queryInput').value = element.textContent;
+        }
+        
+        function clearResults() {
+            document.getElementById('results').style.display = 'none';
+            document.getElementById('results').innerHTML = '';
+        }
+        
+        function handleUpload() {
+            document.getElementById('fileInput').click();
+        }
+        
+        async function uploadFiles() {
+            const fileInput = document.getElementById('fileInput');
+            const files = fileInput.files;
+            
+            if (files.length === 0) return;
+            
+            const formData = new FormData();
+            for (let file of files) {
+                formData.append('files', file);
+            }
+            
+            try {
+                const response = await fetch('/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    alert(`✅ Successfully uploaded ${result.uploaded} file(s)`);
+                    // Trigger reindexing
+                    await fetch('/reindex', { method: 'POST' });
+                } else {
+                    alert('❌ Upload failed: ' + result.error);
+                }
+            } catch (error) {
+                alert('❌ Error uploading files: ' + error.message);
+            }
+        }
+        
+        async function generateTestCases() {
+            const query = document.getElementById('queryInput').value.trim();
+            const topK = parseInt(document.getElementById('topK').value);
+            
+            if (!query) {
+                alert('Please enter a query');
+                return;
+            }
+            
+            document.getElementById('loading').style.display = 'block';
+            document.getElementById('results').style.display = 'none';
+            document.getElementById('generateBtn').disabled = true;
+            
+            try {
+                const response = await fetch('/generate', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ query, top_k: topK })
+                });
+                
+                const data = await response.json();
+                displayResults(data);
+                
+            } catch (error) {
+                document.getElementById('results').innerHTML = `
+                    <div class="error">
+                        <div class="error-title">Error</div>
+                        <div>${error.message}</div>
+                    </div>
+                `;
+                document.getElementById('results').style.display = 'block';
+            } finally {
+                document.getElementById('loading').style.display = 'none';
+                document.getElementById('generateBtn').disabled = false;
+            }
+        }
+        
+        function displayResults(data) {
+            const resultsDiv = document.getElementById('results');
+            
+            if (data.error) {
+                resultsDiv.innerHTML = `
+                    <div class="error">
+                        <div class="error-title">Error: Failed to fetch</div>
+                        <div>${data.error}</div>
+                    </div>
+                `;
+                resultsDiv.style.display = 'block';
+                return;
+            }
+            
+            let html = '';
+            
+            if (data.warning) {
+                html += `
+                    <div class="warning">
+                        <strong>⚠️ Warning:</strong> ${data.warning}
+                        ${data.suggestion ? `<br><br>${data.suggestion}` : ''}
+                    </div>
+                `;
+            }
+            
+            if (data.metadata) {
+                html += `
+                    <div class="metadata">
+                        <div class="metadata-grid">
+                            <div class="metadata-item">
+                                <div class="metadata-label">Chunks Retrieved</div>
+                                <div class="metadata-value">${data.metadata.chunks_retrieved}</div>
+                            </div>
+                            <div class="metadata-item">
+                                <div class="metadata-label">Confidence</div>
+                                <div class="metadata-value">${(data.metadata.avg_confidence * 100).toFixed(0)}%</div>
+                            </div>
+                            <div class="metadata-item">
+                                <div class="metadata-label">Model</div>
+                                <div class="metadata-value" style="font-size: 20px;">${data.metadata.model || 'Groq'}</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+            
+            if (data.test_cases && data.test_cases.length > 0) {
+                html += `
+                    <div class="test-cases-header">
+                        <div class="test-cases-title">✅ Generated Test Cases (${data.test_cases.length})</div>
+                    </div>
+                `;
+                
+                data.test_cases.forEach((tc, index) => {
+                    const typeClass = `badge-${tc.test_type || 'positive'}`;
+                    const priorityClass = `badge-${tc.priority || 'medium'}`;
+                    
+                    html += `
+                        <div class="test-case">
+                            <div class="test-case-header">
+                                <div class="test-case-title">${tc.id || 'TC' + (index + 1)}: ${tc.title}</div>
+                                <div class="test-case-badges">
+                                    <span class="badge ${typeClass}">${tc.test_type || 'positive'}</span>
+                                    <span class="badge ${priorityClass}">${tc.priority || 'medium'}</span>
+                                </div>
+                            </div>
+                            
+                            <div class="test-case-body">
+                                ${tc.goal ? `
+                                <div class="test-case-section">
+                                    <div class="section-title">🎯 GOAL</div>
+                                    <div class="section-content">${tc.goal}</div>
+                                </div>
+                                ` : ''}
+                                
+                                ${tc.preconditions && tc.preconditions.length ? `
+                                <div class="test-case-section">
+                                    <div class="section-title">⚙️ PRECONDITIONS</div>
+                                    <div class="section-content">
+                                        <ul>${tc.preconditions.map(p => `<li>${p}</li>`).join('')}</ul>
+                                    </div>
+                                </div>
+                                ` : ''}
+                                
+                                ${tc.test_data && Object.keys(tc.test_data).length ? `
+                                <div class="test-case-section">
+                                    <div class="section-title">📋 TEST DATA</div>
+                                    <div class="test-data-grid">
+                                        ${Object.entries(tc.test_data).map(([k, v]) => `
+                                            <div class="test-data-item">
+                                                <div class="test-data-key">${k}</div>
+                                                <div class="test-data-value">${v}</div>
+                                            </div>
+                                        `).join('')}
+                                    </div>
+                                </div>
+                                ` : ''}
+                                
+                                ${tc.steps && tc.steps.length ? `
+                                <div class="test-case-section">
+                                    <div class="section-title">📝 STEPS</div>
+                                    <div class="section-content">
+                                        <ol>${tc.steps.map(s => `<li>${s}</li>`).join('')}</ol>
+                                    </div>
+                                </div>
+                                ` : ''}
+                                
+                                ${tc.expected_results && tc.expected_results.length ? `
+                                <div class="test-case-section">
+                                    <div class="section-title">✨ EXPECTED RESULTS</div>
+                                    <div class="section-content">
+                                        <ul>${tc.expected_results.map(r => `<li>${r}</li>`).join('')}</ul>
+                                    </div>
+                                </div>
+                                ` : ''}
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+            
+            if (data.metadata && data.metadata.assumptions && data.metadata.assumptions.length) {
+                html += `
+                    <div class="assumptions-section">
+                        <div class="assumptions-title">💭 Assumptions Made</div>
+                        <ul class="assumptions-list">
+                            ${data.metadata.assumptions.map(a => `<li>${a}</li>`).join('')}
+                        </ul>
+                    </div>
+                `;
+            }
+            
+            resultsDiv.innerHTML = html;
+            resultsDiv.style.display = 'block';
+            resultsDiv.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        
+        document.getElementById('queryInput').addEventListener('keydown', function(e) {
+            if (e.ctrlKey && e.key === 'Enter') {
+                generateTestCases();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,671 @@
+2025-12-31 17:34:15 - app - INFO - Initializing RAG components...
+2025-12-31 17:34:15 - chunking - INFO - TextChunker initialized: size=1000, overlap=200
+2025-12-31 17:34:15 - vector_store - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-31 17:34:25 - vector_store - INFO - VectorStore initialized
+2025-12-31 17:34:25 - retriever - INFO - HybridRetriever initialized
+2025-12-31 17:34:25 - generator - INFO - GroqGenerator initialized with model: llama-3.3-70b-versatile
+2025-12-31 17:34:25 - app - INFO - ============================================================
+2025-12-31 17:34:25 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 17:34:25 - app - INFO - ============================================================
+2025-12-31 17:34:25 - app - INFO - Loading existing index...
+2025-12-31 17:34:25 - vector_store - INFO - Loading index from index
+2025-12-31 17:35:20 - __main__ - INFO - Uploaded: Screenshot_2025-07-19_183550.png
+2025-12-31 17:35:40 - __main__ - INFO - Query: generate a test case
+2025-12-31 17:35:40 - __main__ - INFO - Reindexing...
+2025-12-31 17:35:40 - app - INFO - ============================================================
+2025-12-31 17:35:40 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 17:35:40 - app - INFO - ============================================================
+2025-12-31 17:35:40 - app - INFO - Found 14 files to process
+2025-12-31 17:35:40 - app - INFO - Processing: Booking.com Filters Flight.pdf
+2025-12-31 17:35:40 - app - INFO - Processing: Booking.com Flight Search.docx
+2025-12-31 17:35:40 - app - INFO - Processing: Booking.com Hotel Search.docx
+2025-12-31 17:35:40 - app - INFO - Processing: Dashboard Feature.docx
+2025-12-31 17:35:41 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 17:35:41 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 17:35:41 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 17:35:41 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 17:35:42 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 17:35:42 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 17:35:42 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 17:35:42 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 17:35:43 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 17:35:43 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 17:35:43 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 17:35:43 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 17:35:43 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 17:35:43 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 17:35:43 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 17:35:43 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 17:35:43 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 17:35:43 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 17:35:43 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 17:35:43 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 17:35:44 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 17:35:44 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 17:35:44 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 17:35:44 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 17:35:44 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 17:35:44 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 17:35:44 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 17:35:44 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 17:35:44 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 17:35:44 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 17:35:44 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 17:35:44 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 17:35:44 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 17:35:44 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 17:35:44 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 17:35:44 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 17:35:44 - app - INFO - Processing: Screenshot_2025-07-19_183550.png
+2025-12-31 17:35:44 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 17:35:44 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 17:35:44 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 17:35:44 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 17:35:44 - app - INFO - 
+Indexing 26 chunks...
+2025-12-31 17:35:44 - vector_store - INFO - Indexing 26 chunks...
+2025-12-31 17:35:44 - vector_store - INFO - Generating embeddings...
+2025-12-31 17:36:03 - vector_store - INFO - Building FAISS index...
+2025-12-31 17:36:03 - vector_store - INFO - [OK] Indexed {len(chunks)} chunks
+2025-12-31 17:36:03 - vector_store - INFO - Saving index to index
+2025-12-31 17:36:03 - app - INFO - ============================================================
+2025-12-31 17:36:03 - app - INFO - INGESTION COMPLETE
+2025-12-31 17:36:03 - app - INFO - ============================================================
+2025-12-31 17:36:03 - app - INFO - Processed: 14/14 files
+2025-12-31 17:36:03 - app - INFO - Total chunks: 26
+2025-12-31 17:36:03 - app - INFO - ============================================================
+2025-12-31 17:36:03 - app - INFO - PROCESSING QUERY: generate a test case
+2025-12-31 17:36:03 - app - INFO - ============================================================
+2025-12-31 17:36:03 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 17:36:03 - retriever - INFO - Retrieved 1 chunks (avg score: 0.300)
+2025-12-31 17:36:03 - app - INFO - Retrieved 1 chunks
+2025-12-31 17:36:03 - app - INFO - Average confidence: 0.300
+2025-12-31 17:36:03 - app - INFO - Generating test cases with Groq...
+2025-12-31 17:36:03 - generator - INFO - Generating test cases with Groq...
+2025-12-31 17:36:06 - generator - INFO - [OK] Groq response received
+2025-12-31 17:36:06 - generator - INFO - Parsed 9 test cases successfully
+2025-12-31 17:36:06 - app - INFO - Generated 9 test cases
+2025-12-31 17:36:06 - app - INFO - ============================================================
+2025-12-31 22:37:17 - app - INFO - Initializing RAG components...
+2025-12-31 22:37:17 - chunking - INFO - TextChunker initialized: size=1000, overlap=200
+2025-12-31 22:37:17 - vector_store - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-31 22:37:22 - vector_store - INFO - VectorStore initialized
+2025-12-31 22:37:22 - retriever - INFO - HybridRetriever initialized
+2025-12-31 22:37:22 - generator - INFO - GroqGenerator initialized with model: llama-3.3-70b-versatile
+2025-12-31 22:37:22 - app - INFO - ============================================================
+2025-12-31 22:37:22 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 22:37:22 - app - INFO - ============================================================
+2025-12-31 22:37:22 - app - INFO - Loading existing index...
+2025-12-31 22:37:22 - vector_store - INFO - Loading index from index
+2025-12-31 22:37:41 - __main__ - INFO - Web request: Create test cases for dashboard creation
+2025-12-31 22:37:41 - app - INFO - ============================================================
+2025-12-31 22:37:41 - app - INFO - PROCESSING QUERY: Create test cases for dashboard creation
+2025-12-31 22:37:41 - app - INFO - ============================================================
+2025-12-31 22:37:41 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:37:44 - retriever - INFO - Retrieved 5 chunks (avg score: 0.484)
+2025-12-31 22:37:44 - app - INFO - Retrieved 5 chunks
+2025-12-31 22:37:44 - app - INFO - Average confidence: 0.484
+2025-12-31 22:37:44 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:37:44 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:37:46 - generator - INFO - [OK] Groq response received
+2025-12-31 22:37:46 - generator - ERROR - Failed to parse JSON: Expecting ',' delimiter: line 1 column 2524 (char 2523)
+2025-12-31 22:37:46 - generator - INFO - Saved problematic response to debug_response.txt
+2025-12-31 22:37:46 - app - INFO - Generated 0 test cases
+2025-12-31 22:37:46 - app - INFO - ============================================================
+2025-12-31 22:37:56 - __main__ - INFO - Web request: Generate negative test cases for chart validation
+2025-12-31 22:37:56 - app - INFO - ============================================================
+2025-12-31 22:37:56 - app - INFO - PROCESSING QUERY: Generate negative test cases for chart validation
+2025-12-31 22:37:56 - app - INFO - ============================================================
+2025-12-31 22:37:56 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:37:56 - retriever - INFO - Retrieved 3 chunks (avg score: 0.477)
+2025-12-31 22:37:56 - app - INFO - Retrieved 3 chunks
+2025-12-31 22:37:56 - app - INFO - Average confidence: 0.477
+2025-12-31 22:37:56 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:37:56 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:37:58 - generator - INFO - [OK] Groq response received
+2025-12-31 22:37:58 - generator - INFO - Parsed 4 test cases successfully
+2025-12-31 22:37:58 - app - INFO - Generated 4 test cases
+2025-12-31 22:37:58 - app - INFO - ============================================================
+2025-12-31 22:38:14 - __main__ - INFO - Web request: Create test cases for dashboard creation
+2025-12-31 22:38:14 - app - INFO - ============================================================
+2025-12-31 22:38:14 - app - INFO - PROCESSING QUERY: Create test cases for dashboard creation
+2025-12-31 22:38:14 - app - INFO - ============================================================
+2025-12-31 22:38:14 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:38:14 - retriever - INFO - Retrieved 5 chunks (avg score: 0.484)
+2025-12-31 22:38:14 - app - INFO - Retrieved 5 chunks
+2025-12-31 22:38:14 - app - INFO - Average confidence: 0.484
+2025-12-31 22:38:14 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:38:14 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:38:16 - generator - INFO - [OK] Groq response received
+2025-12-31 22:38:16 - generator - ERROR - Failed to parse JSON: Expecting ',' delimiter: line 1 column 3113 (char 3112)
+2025-12-31 22:38:16 - generator - INFO - Saved problematic response to debug_response.txt
+2025-12-31 22:38:16 - app - INFO - Generated 0 test cases
+2025-12-31 22:38:16 - app - INFO - ============================================================
+2025-12-31 22:39:32 - app - INFO - Initializing RAG components...
+2025-12-31 22:39:32 - chunking - INFO - TextChunker initialized: size=1000, overlap=200
+2025-12-31 22:39:32 - vector_store - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-31 22:39:35 - vector_store - INFO - VectorStore initialized
+2025-12-31 22:39:35 - retriever - INFO - HybridRetriever initialized
+2025-12-31 22:39:35 - generator - INFO - GroqGenerator initialized with model: llama-3.3-70b-versatile
+2025-12-31 22:39:35 - app - INFO - ============================================================
+2025-12-31 22:39:35 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 22:39:35 - app - INFO - ============================================================
+2025-12-31 22:39:35 - app - INFO - Loading existing index...
+2025-12-31 22:39:35 - vector_store - INFO - Loading index from index
+2025-12-31 22:39:54 - __main__ - INFO - Web request: Generate negative test cases for chart validation
+2025-12-31 22:39:54 - app - INFO - ============================================================
+2025-12-31 22:39:54 - app - INFO - PROCESSING QUERY: Generate negative test cases for chart validation
+2025-12-31 22:39:54 - app - INFO - ============================================================
+2025-12-31 22:39:54 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:39:55 - retriever - INFO - Retrieved 3 chunks (avg score: 0.477)
+2025-12-31 22:39:55 - app - INFO - Retrieved 3 chunks
+2025-12-31 22:39:55 - app - INFO - Average confidence: 0.477
+2025-12-31 22:39:55 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:39:55 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:39:57 - generator - INFO - [OK] Groq response received
+2025-12-31 22:39:57 - generator - INFO - Parsed 4 test cases successfully
+2025-12-31 22:39:57 - app - INFO - Generated 4 test cases
+2025-12-31 22:39:57 - app - INFO - ============================================================
+2025-12-31 22:40:06 - __main__ - INFO - Web request: Create test cases for dashboard creation
+2025-12-31 22:40:06 - app - INFO - ============================================================
+2025-12-31 22:40:06 - app - INFO - PROCESSING QUERY: Create test cases for dashboard creation
+2025-12-31 22:40:06 - app - INFO - ============================================================
+2025-12-31 22:40:06 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:40:06 - retriever - INFO - Retrieved 5 chunks (avg score: 0.484)
+2025-12-31 22:40:06 - app - INFO - Retrieved 5 chunks
+2025-12-31 22:40:06 - app - INFO - Average confidence: 0.484
+2025-12-31 22:40:06 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:40:06 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:40:08 - generator - INFO - [OK] Groq response received
+2025-12-31 22:40:08 - generator - INFO - Parsed 5 test cases successfully
+2025-12-31 22:40:08 - app - INFO - Generated 5 test cases
+2025-12-31 22:40:08 - app - INFO - ============================================================
+2025-12-31 22:40:21 - __main__ - INFO - Web request: Boundary test cases for user permissions
+2025-12-31 22:40:21 - app - INFO - ============================================================
+2025-12-31 22:40:21 - app - INFO - PROCESSING QUERY: Boundary test cases for user permissions
+2025-12-31 22:40:21 - app - INFO - ============================================================
+2025-12-31 22:40:21 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:40:21 - retriever - INFO - Retrieved 1 chunks (avg score: 0.473)
+2025-12-31 22:40:21 - app - INFO - Retrieved 1 chunks
+2025-12-31 22:40:21 - app - INFO - Average confidence: 0.473
+2025-12-31 22:40:21 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:40:21 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:40:23 - generator - INFO - [OK] Groq response received
+2025-12-31 22:40:23 - generator - INFO - Parsed 4 test cases successfully
+2025-12-31 22:40:23 - app - INFO - Generated 4 test cases
+2025-12-31 22:40:23 - app - INFO - ============================================================
+2025-12-31 22:40:40 - __main__ - INFO - Web request: Edge cases for flight booking
+2025-12-31 22:40:40 - app - INFO - ============================================================
+2025-12-31 22:40:40 - app - INFO - PROCESSING QUERY: Edge cases for flight booking
+2025-12-31 22:40:40 - app - INFO - ============================================================
+2025-12-31 22:40:40 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:40:40 - retriever - INFO - Retrieved 5 chunks (avg score: 0.462)
+2025-12-31 22:40:40 - app - INFO - Retrieved 5 chunks
+2025-12-31 22:40:40 - app - INFO - Average confidence: 0.462
+2025-12-31 22:40:40 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:40:40 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:40:43 - generator - INFO - [OK] Groq response received
+2025-12-31 22:40:43 - generator - INFO - Parsed 5 test cases successfully
+2025-12-31 22:40:43 - app - INFO - Generated 5 test cases
+2025-12-31 22:40:43 - app - INFO - ============================================================
+2025-12-31 22:49:10 - app - INFO - Initializing RAG components...
+2025-12-31 22:49:10 - chunking - INFO - TextChunker initialized: size=1000, overlap=200
+2025-12-31 22:49:10 - vector_store - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-31 22:49:13 - vector_store - INFO - VectorStore initialized
+2025-12-31 22:49:13 - retriever - INFO - HybridRetriever initialized
+2025-12-31 22:49:13 - generator - INFO - GroqGenerator initialized with model: llama-3.3-70b-versatile
+2025-12-31 22:49:13 - app - INFO - ============================================================
+2025-12-31 22:49:13 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 22:49:13 - app - INFO - ============================================================
+2025-12-31 22:49:13 - app - INFO - Loading existing index...
+2025-12-31 22:49:13 - vector_store - INFO - Loading index from index
+2025-12-31 22:49:44 - __main__ - INFO - Re-indexing after upload: Screenshot_2025-07-19_183550.png
+2025-12-31 22:49:44 - app - INFO - ============================================================
+2025-12-31 22:49:44 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 22:49:44 - app - INFO - ============================================================
+2025-12-31 22:49:44 - app - INFO - Loading existing index...
+2025-12-31 22:49:44 - vector_store - INFO - Loading index from index
+2025-12-31 22:49:44 - __main__ - INFO - Web request: Generate comprehensive test cases based on the uploaded document: Screenshot 2025-07-19 183550.png
+2025-12-31 22:49:44 - app - INFO - ============================================================
+2025-12-31 22:49:44 - app - INFO - PROCESSING QUERY: Generate comprehensive test cases based on the uploaded document: Screenshot 2025-07-19 183550.png
+2025-12-31 22:49:44 - app - INFO - ============================================================
+2025-12-31 22:49:44 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:49:45 - retriever - INFO - Retrieved 1 chunks (avg score: 0.300)
+2025-12-31 22:49:45 - app - INFO - Retrieved 1 chunks
+2025-12-31 22:49:45 - app - INFO - Average confidence: 0.300
+2025-12-31 22:49:45 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:49:45 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:49:47 - generator - INFO - [OK] Groq response received
+2025-12-31 22:49:47 - generator - INFO - Parsed 4 test cases successfully
+2025-12-31 22:49:47 - app - INFO - Generated 4 test cases
+2025-12-31 22:49:47 - app - INFO - ============================================================
+2025-12-31 22:50:21 - __main__ - INFO - Re-indexing after upload: Screenshot_2025-07-31_110335.png
+2025-12-31 22:50:21 - app - INFO - ============================================================
+2025-12-31 22:50:21 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 22:50:21 - app - INFO - ============================================================
+2025-12-31 22:50:21 - app - INFO - Loading existing index...
+2025-12-31 22:50:21 - vector_store - INFO - Loading index from index
+2025-12-31 22:50:21 - __main__ - INFO - Web request: Generate comprehensive test cases based on the uploaded document: Screenshot 2025-07-31 110335.png
+2025-12-31 22:50:21 - app - INFO - ============================================================
+2025-12-31 22:50:21 - app - INFO - PROCESSING QUERY: Generate comprehensive test cases based on the uploaded document: Screenshot 2025-07-31 110335.png
+2025-12-31 22:50:21 - app - INFO - ============================================================
+2025-12-31 22:50:21 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:50:21 - retriever - INFO - Retrieved 1 chunks (avg score: 0.300)
+2025-12-31 22:50:21 - app - INFO - Retrieved 1 chunks
+2025-12-31 22:50:21 - app - INFO - Average confidence: 0.300
+2025-12-31 22:50:21 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:50:21 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:50:23 - generator - INFO - [OK] Groq response received
+2025-12-31 22:50:23 - generator - INFO - Parsed 4 test cases successfully
+2025-12-31 22:50:23 - app - INFO - Generated 4 test cases
+2025-12-31 22:50:23 - app - INFO - ============================================================
+2025-12-31 22:50:35 - __main__ - INFO - Re-indexing after upload: Screenshot_2025-07-19_183550.png
+2025-12-31 22:50:35 - app - INFO - ============================================================
+2025-12-31 22:50:35 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 22:50:35 - app - INFO - ============================================================
+2025-12-31 22:50:35 - app - INFO - Loading existing index...
+2025-12-31 22:50:35 - vector_store - INFO - Loading index from index
+2025-12-31 22:50:35 - __main__ - INFO - Web request: Generate comprehensive test cases based on the uploaded document: Screenshot 2025-07-19 183550.png
+2025-12-31 22:50:35 - app - INFO - ============================================================
+2025-12-31 22:50:35 - app - INFO - PROCESSING QUERY: Generate comprehensive test cases based on the uploaded document: Screenshot 2025-07-19 183550.png
+2025-12-31 22:50:35 - app - INFO - ============================================================
+2025-12-31 22:50:35 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:50:35 - retriever - INFO - Retrieved 1 chunks (avg score: 0.300)
+2025-12-31 22:50:35 - app - INFO - Retrieved 1 chunks
+2025-12-31 22:50:35 - app - INFO - Average confidence: 0.300
+2025-12-31 22:50:35 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:50:35 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:50:38 - generator - INFO - [OK] Groq response received
+2025-12-31 22:50:38 - generator - INFO - Parsed 4 test cases successfully
+2025-12-31 22:50:38 - app - INFO - Generated 4 test cases
+2025-12-31 22:50:38 - app - INFO - ============================================================
+2025-12-31 22:52:39 - app - INFO - Initializing RAG components...
+2025-12-31 22:52:39 - chunking - INFO - TextChunker initialized: size=1000, overlap=200
+2025-12-31 22:52:39 - vector_store - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-31 22:52:43 - vector_store - INFO - VectorStore initialized
+2025-12-31 22:52:43 - retriever - INFO - HybridRetriever initialized
+2025-12-31 22:52:43 - generator - INFO - GroqGenerator initialized with model: llama-3.3-70b-versatile
+2025-12-31 22:52:43 - app - INFO - ============================================================
+2025-12-31 22:52:43 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 22:52:43 - app - INFO - ============================================================
+2025-12-31 22:52:43 - app - INFO - Loading existing index...
+2025-12-31 22:52:43 - vector_store - INFO - Loading index from index
+2025-12-31 22:52:55 - __main__ - INFO - Uploaded: Screenshot_2025-07-31_110335.png
+2025-12-31 22:53:22 - __main__ - INFO - Query: generate the testcase for the above image
+2025-12-31 22:53:22 - __main__ - INFO - Reindexing...
+2025-12-31 22:53:22 - app - INFO - ============================================================
+2025-12-31 22:53:22 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 22:53:22 - app - INFO - ============================================================
+2025-12-31 22:53:22 - app - INFO - Found 15 files to process
+2025-12-31 22:53:22 - app - INFO - Processing: Booking.com Filters Flight.pdf
+2025-12-31 22:53:22 - app - INFO - Processing: Booking.com Flight Search.docx
+2025-12-31 22:53:22 - app - INFO - Processing: Booking.com Hotel Search.docx
+2025-12-31 22:53:22 - app - INFO - Processing: Dashboard Feature.docx
+2025-12-31 22:53:22 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:53:22 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:53:22 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:53:22 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:53:23 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:53:23 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:53:23 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:53:23 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:53:23 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:53:23 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:53:23 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:53:23 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:53:23 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:53:23 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:53:23 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:53:23 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:53:23 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:53:23 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:53:23 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:53:23 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:53:24 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:53:24 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:53:24 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:53:24 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:53:24 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:53:24 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:53:24 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:53:24 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:53:24 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:53:24 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:53:24 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:53:24 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:53:24 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:53:24 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:53:24 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:53:24 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:53:24 - app - INFO - Processing: Screenshot_2025-07-19_183550.png
+2025-12-31 22:53:24 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:53:24 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:53:24 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:53:24 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:53:24 - app - INFO - Processing: Screenshot_2025-07-31_110335.png
+2025-12-31 22:53:24 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:53:24 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:53:24 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:53:24 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:53:24 - app - INFO - 
+Indexing 27 chunks...
+2025-12-31 22:53:24 - vector_store - INFO - Indexing 27 chunks...
+2025-12-31 22:53:24 - vector_store - INFO - Generating embeddings...
+2025-12-31 22:53:29 - vector_store - INFO - Building FAISS index...
+2025-12-31 22:53:29 - vector_store - INFO - [OK] Indexed {len(chunks)} chunks
+2025-12-31 22:53:29 - vector_store - INFO - Saving index to index
+2025-12-31 22:53:29 - app - INFO - ============================================================
+2025-12-31 22:53:29 - app - INFO - INGESTION COMPLETE
+2025-12-31 22:53:29 - app - INFO - ============================================================
+2025-12-31 22:53:29 - app - INFO - Processed: 15/15 files
+2025-12-31 22:53:29 - app - INFO - Total chunks: 27
+2025-12-31 22:53:29 - app - INFO - ============================================================
+2025-12-31 22:53:29 - app - INFO - PROCESSING QUERY: generate the testcase for the above image
+2025-12-31 22:53:29 - app - INFO - ============================================================
+2025-12-31 22:53:29 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:53:29 - retriever - INFO - Retrieved 1 chunks (avg score: 0.300)
+2025-12-31 22:53:29 - app - INFO - Retrieved 1 chunks
+2025-12-31 22:53:29 - app - INFO - Average confidence: 0.300
+2025-12-31 22:53:29 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:53:29 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:53:34 - generator - INFO - [OK] Groq response received
+2025-12-31 22:53:34 - generator - INFO - Parsed 19 test cases successfully
+2025-12-31 22:53:34 - app - INFO - Generated 19 test cases
+2025-12-31 22:53:34 - app - INFO - ============================================================
+2025-12-31 22:54:01 - __main__ - INFO - Uploaded: Screenshot_2025-10-05_212953.png
+2025-12-31 22:54:06 - __main__ - INFO - Query: generate the testcase for the above image
+2025-12-31 22:54:06 - __main__ - INFO - Reindexing...
+2025-12-31 22:54:06 - app - INFO - ============================================================
+2025-12-31 22:54:06 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 22:54:06 - app - INFO - ============================================================
+2025-12-31 22:54:06 - app - INFO - Found 16 files to process
+2025-12-31 22:54:06 - app - INFO - Processing: Booking.com Filters Flight.pdf
+2025-12-31 22:54:06 - app - INFO - Processing: Booking.com Flight Search.docx
+2025-12-31 22:54:06 - app - INFO - Processing: Booking.com Hotel Search.docx
+2025-12-31 22:54:06 - app - INFO - Processing: Dashboard Feature.docx
+2025-12-31 22:54:07 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:07 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:07 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:07 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:07 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:07 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:07 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:07 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:08 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:08 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:08 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:08 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:08 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:08 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:08 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:08 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:08 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:08 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:08 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:08 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:08 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:08 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:08 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:08 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:08 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:08 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:08 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:08 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:09 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:09 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:09 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:09 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:09 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:09 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:09 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:09 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:09 - app - INFO - Processing: Screenshot_2025-07-19_183550.png
+2025-12-31 22:54:09 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:09 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:09 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:09 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:09 - app - INFO - Processing: Screenshot_2025-07-31_110335.png
+2025-12-31 22:54:09 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:09 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:09 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:09 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:09 - app - INFO - Processing: Screenshot_2025-10-05_212953.png
+2025-12-31 22:54:09 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:54:09 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:54:09 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:54:09 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:54:09 - app - INFO - 
+Indexing 28 chunks...
+2025-12-31 22:54:09 - vector_store - INFO - Indexing 28 chunks...
+2025-12-31 22:54:09 - vector_store - INFO - Generating embeddings...
+2025-12-31 22:54:15 - vector_store - INFO - Building FAISS index...
+2025-12-31 22:54:15 - vector_store - INFO - [OK] Indexed {len(chunks)} chunks
+2025-12-31 22:54:15 - vector_store - INFO - Saving index to index
+2025-12-31 22:54:15 - app - INFO - ============================================================
+2025-12-31 22:54:15 - app - INFO - INGESTION COMPLETE
+2025-12-31 22:54:15 - app - INFO - ============================================================
+2025-12-31 22:54:15 - app - INFO - Processed: 16/16 files
+2025-12-31 22:54:15 - app - INFO - Total chunks: 28
+2025-12-31 22:54:15 - app - INFO - ============================================================
+2025-12-31 22:54:15 - app - INFO - PROCESSING QUERY: generate the testcase for the above image
+2025-12-31 22:54:15 - app - INFO - ============================================================
+2025-12-31 22:54:15 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:54:15 - retriever - INFO - Retrieved 1 chunks (avg score: 0.300)
+2025-12-31 22:54:15 - app - INFO - Retrieved 1 chunks
+2025-12-31 22:54:15 - app - INFO - Average confidence: 0.300
+2025-12-31 22:54:15 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:54:15 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:54:20 - generator - INFO - [OK] Groq response received
+2025-12-31 22:54:20 - generator - INFO - Parsed 18 test cases successfully
+2025-12-31 22:54:20 - app - INFO - Generated 18 test cases
+2025-12-31 22:54:20 - app - INFO - ============================================================
+2025-12-31 22:54:39 - __main__ - INFO - Uploaded: Susmitha.pdf
+2025-12-31 22:55:07 - __main__ - INFO - Uploaded: LANA_-_THE_VOICE_ASSISTANT.pdf
+2025-12-31 22:55:27 - __main__ - INFO - Query: create testcase for the uploaded document
+2025-12-31 22:55:27 - __main__ - INFO - Reindexing...
+2025-12-31 22:55:27 - app - INFO - ============================================================
+2025-12-31 22:55:27 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 22:55:27 - app - INFO - ============================================================
+2025-12-31 22:55:27 - app - INFO - Found 18 files to process
+2025-12-31 22:55:27 - app - INFO - Processing: Booking.com Filters Flight.pdf
+2025-12-31 22:55:27 - app - INFO - Processing: LANA_-_THE_VOICE_ASSISTANT.pdf
+2025-12-31 22:55:27 - app - INFO - Processing: Susmitha.pdf
+2025-12-31 22:55:27 - ingestion - WARNING - No text extracted from Susmitha.pdf
+2025-12-31 22:55:27 - app - WARNING -   No content extracted from Susmitha.pdf
+2025-12-31 22:55:27 - app - INFO - Processing: Booking.com Flight Search.docx
+2025-12-31 22:55:28 - app - INFO - Processing: Booking.com Hotel Search.docx
+2025-12-31 22:55:28 - app - INFO - Processing: Dashboard Feature.docx
+2025-12-31 22:55:28 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:28 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:28 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:28 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:28 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:28 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:28 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:28 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:29 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:29 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:29 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:29 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:29 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:29 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:29 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:29 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:29 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:29 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:29 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:29 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:30 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:30 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:30 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:30 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:30 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:30 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:30 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:30 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:30 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:30 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:30 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:30 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:30 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:30 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:30 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:30 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:30 - app - INFO - Processing: Screenshot_2025-07-19_183550.png
+2025-12-31 22:55:30 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:30 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:30 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:30 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:30 - app - INFO - Processing: Screenshot_2025-07-31_110335.png
+2025-12-31 22:55:30 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:30 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:30 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:30 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:30 - app - INFO - Processing: Screenshot_2025-10-05_212953.png
+2025-12-31 22:55:30 - ingestion - ERROR - Tesseract OCR not found. Please install it:
+2025-12-31 22:55:30 - ingestion - ERROR -   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+2025-12-31 22:55:30 - ingestion - ERROR -   macOS: brew install tesseract
+2025-12-31 22:55:30 - ingestion - ERROR -   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2025-12-31 22:55:30 - app - INFO - 
+Indexing 57 chunks...
+2025-12-31 22:55:30 - vector_store - INFO - Indexing 57 chunks...
+2025-12-31 22:55:30 - vector_store - INFO - Generating embeddings...
+2025-12-31 22:55:39 - vector_store - INFO - Building FAISS index...
+2025-12-31 22:55:39 - vector_store - INFO - [OK] Indexed {len(chunks)} chunks
+2025-12-31 22:55:39 - vector_store - INFO - Saving index to index
+2025-12-31 22:55:39 - app - INFO - ============================================================
+2025-12-31 22:55:39 - app - INFO - INGESTION COMPLETE
+2025-12-31 22:55:39 - app - INFO - ============================================================
+2025-12-31 22:55:39 - app - INFO - Processed: 17/18 files
+2025-12-31 22:55:39 - app - INFO - Total chunks: 57
+2025-12-31 22:55:39 - app - INFO - ============================================================
+2025-12-31 22:55:39 - app - INFO - PROCESSING QUERY: create testcase for the uploaded document
+2025-12-31 22:55:39 - app - INFO - ============================================================
+2025-12-31 22:55:39 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 22:55:39 - retriever - INFO - Retrieved 1 chunks (avg score: 0.300)
+2025-12-31 22:55:39 - app - INFO - Retrieved 1 chunks
+2025-12-31 22:55:39 - app - INFO - Average confidence: 0.300
+2025-12-31 22:55:39 - app - INFO - Generating test cases with Groq...
+2025-12-31 22:55:39 - generator - INFO - Generating test cases with Groq...
+2025-12-31 22:55:41 - generator - INFO - [OK] Groq response received
+2025-12-31 22:55:41 - generator - INFO - Parsed 3 test cases successfully
+2025-12-31 22:55:41 - app - INFO - Generated 3 test cases
+2025-12-31 22:55:41 - app - INFO - ============================================================
+2025-12-31 22:59:29 - app - INFO - Initializing RAG components...
+2025-12-31 22:59:29 - chunking - INFO - TextChunker initialized: size=1000, overlap=200
+2025-12-31 22:59:29 - vector_store - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-31 22:59:33 - vector_store - INFO - VectorStore initialized
+2025-12-31 22:59:33 - retriever - INFO - HybridRetriever initialized
+2025-12-31 22:59:33 - generator - INFO - GroqGenerator initialized with model: llama-3.3-70b-versatile
+2025-12-31 22:59:33 - app - INFO - ============================================================
+2025-12-31 22:59:33 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 22:59:33 - app - INFO - ============================================================
+2025-12-31 22:59:33 - app - INFO - Loading existing index...
+2025-12-31 22:59:33 - vector_store - INFO - Loading index from index
+2025-12-31 23:00:24 - app - INFO - Initializing RAG components...
+2025-12-31 23:00:24 - chunking - INFO - TextChunker initialized: size=1000, overlap=200
+2025-12-31 23:00:24 - vector_store - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-31 23:00:27 - vector_store - INFO - VectorStore initialized
+2025-12-31 23:00:27 - retriever - INFO - HybridRetriever initialized
+2025-12-31 23:00:27 - generator - INFO - GroqGenerator initialized with model: llama-3.3-70b-versatile
+2025-12-31 23:00:27 - app - INFO - ============================================================
+2025-12-31 23:00:27 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 23:00:27 - app - INFO - ============================================================
+2025-12-31 23:00:27 - app - INFO - Loading existing index...
+2025-12-31 23:00:27 - vector_store - INFO - Loading index from index
+2025-12-31 23:09:56 - __main__ - INFO - Web request: Generate negative test cases for chart validation
+2025-12-31 23:09:56 - app - INFO - ============================================================
+2025-12-31 23:09:56 - app - INFO - PROCESSING QUERY: Generate negative test cases for chart validation
+2025-12-31 23:09:56 - app - INFO - ============================================================
+2025-12-31 23:09:56 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 23:09:58 - retriever - INFO - Retrieved 3 chunks (avg score: 0.481)
+2025-12-31 23:09:58 - app - INFO - Retrieved 3 chunks
+2025-12-31 23:09:58 - app - INFO - Average confidence: 0.481
+2025-12-31 23:09:58 - app - INFO - Generating test cases with Groq...
+2025-12-31 23:09:58 - generator - INFO - Generating test cases with Groq...
+2025-12-31 23:10:00 - generator - INFO - [OK] Groq response received
+2025-12-31 23:10:00 - generator - INFO - Parsed 4 test cases successfully
+2025-12-31 23:10:00 - app - INFO - Generated 4 test cases
+2025-12-31 23:10:00 - app - INFO - ============================================================
+2025-12-31 23:10:10 - __main__ - INFO - Web request: Create test cases for dashboard creation
+2025-12-31 23:10:10 - app - INFO - ============================================================
+2025-12-31 23:10:10 - app - INFO - PROCESSING QUERY: Create test cases for dashboard creation
+2025-12-31 23:10:10 - app - INFO - ============================================================
+2025-12-31 23:10:10 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 23:10:10 - retriever - INFO - Retrieved 5 chunks (avg score: 0.492)
+2025-12-31 23:10:10 - app - INFO - Retrieved 5 chunks
+2025-12-31 23:10:10 - app - INFO - Average confidence: 0.492
+2025-12-31 23:10:10 - app - INFO - Generating test cases with Groq...
+2025-12-31 23:10:10 - generator - INFO - Generating test cases with Groq...
+2025-12-31 23:10:11 - generator - INFO - [OK] Groq response received
+2025-12-31 23:10:11 - generator - INFO - Parsed 4 test cases successfully
+2025-12-31 23:10:11 - app - INFO - Generated 4 test cases
+2025-12-31 23:10:11 - app - INFO - ============================================================
+2025-12-31 23:10:37 - __main__ - INFO - Web request: Create test cases for dashboard creation
+2025-12-31 23:10:37 - app - INFO - ============================================================
+2025-12-31 23:10:37 - app - INFO - PROCESSING QUERY: Create test cases for dashboard creation
+2025-12-31 23:10:37 - app - INFO - ============================================================
+2025-12-31 23:10:37 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 23:10:37 - retriever - INFO - Retrieved 5 chunks (avg score: 0.492)
+2025-12-31 23:10:37 - app - INFO - Retrieved 5 chunks
+2025-12-31 23:10:37 - app - INFO - Average confidence: 0.492
+2025-12-31 23:10:37 - app - INFO - Generating test cases with Groq...
+2025-12-31 23:10:37 - generator - INFO - Generating test cases with Groq...
+2025-12-31 23:10:40 - generator - INFO - [OK] Groq response received
+2025-12-31 23:10:40 - generator - ERROR - Failed to parse JSON: Expecting ',' delimiter: line 1 column 3359 (char 3358)
+2025-12-31 23:10:40 - generator - INFO - Saved problematic response to debug_response.txt
+2025-12-31 23:10:40 - app - INFO - Generated 0 test cases
+2025-12-31 23:10:40 - app - INFO - ============================================================
+2025-12-31 23:16:04 - app - INFO - Initializing RAG components...
+2025-12-31 23:16:04 - chunking - INFO - TextChunker initialized: size=1000, overlap=200
+2025-12-31 23:16:04 - vector_store - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-31 23:16:08 - vector_store - INFO - VectorStore initialized
+2025-12-31 23:16:08 - retriever - INFO - HybridRetriever initialized
+2025-12-31 23:16:08 - generator - INFO - GroqGenerator initialized with model: llama-3.3-70b-versatile
+2025-12-31 23:16:08 - app - INFO - ============================================================
+2025-12-31 23:16:08 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-31 23:16:08 - app - INFO - ============================================================
+2025-12-31 23:16:08 - app - INFO - Loading existing index...
+2025-12-31 23:16:08 - vector_store - INFO - Loading index from index
+2025-12-31 23:16:20 - __main__ - INFO - Web request: Generate negative test cases for chart validation
+2025-12-31 23:16:20 - app - INFO - ============================================================
+2025-12-31 23:16:20 - app - INFO - PROCESSING QUERY: Generate negative test cases for chart validation
+2025-12-31 23:16:20 - app - INFO - ============================================================
+2025-12-31 23:16:20 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 23:16:23 - retriever - INFO - Retrieved 3 chunks (avg score: 0.481)
+2025-12-31 23:16:23 - app - INFO - Retrieved 3 chunks
+2025-12-31 23:16:23 - app - INFO - Average confidence: 0.481
+2025-12-31 23:16:23 - app - INFO - Generating test cases with Groq...
+2025-12-31 23:16:23 - generator - INFO - Generating test cases with Groq...
+2025-12-31 23:16:25 - generator - INFO - [OK] Groq response received
+2025-12-31 23:16:25 - generator - INFO - Parsed 4 test cases successfully
+2025-12-31 23:16:25 - app - INFO - Generated 4 test cases
+2025-12-31 23:16:25 - app - INFO - ============================================================
+2025-12-31 23:16:30 - __main__ - INFO - Web request: Test cases for hotel search filters
+2025-12-31 23:16:30 - app - INFO - ============================================================
+2025-12-31 23:16:30 - app - INFO - PROCESSING QUERY: Test cases for hotel search filters
+2025-12-31 23:16:30 - app - INFO - ============================================================
+2025-12-31 23:16:30 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 23:16:30 - retriever - INFO - Retrieved 5 chunks (avg score: 0.594)
+2025-12-31 23:16:30 - app - INFO - Retrieved 5 chunks
+2025-12-31 23:16:30 - app - INFO - Average confidence: 0.594
+2025-12-31 23:16:30 - app - INFO - Generating test cases with Groq...
+2025-12-31 23:16:30 - generator - INFO - Generating test cases with Groq...
+2025-12-31 23:16:33 - generator - INFO - [OK] Groq response received
+2025-12-31 23:16:33 - generator - INFO - Parsed 5 test cases successfully
+2025-12-31 23:16:33 - app - INFO - Generated 5 test cases
+2025-12-31 23:16:33 - app - INFO - ============================================================
+2025-12-31 23:16:45 - __main__ - INFO - Web request: Edge cases for flight booking
+2025-12-31 23:16:45 - app - INFO - ============================================================
+2025-12-31 23:16:45 - app - INFO - PROCESSING QUERY: Edge cases for flight booking
+2025-12-31 23:16:45 - app - INFO - ============================================================
+2025-12-31 23:16:45 - app - INFO - Retrieving top 5 chunks...
+2025-12-31 23:16:45 - retriever - INFO - Retrieved 5 chunks (avg score: 0.471)
+2025-12-31 23:16:45 - app - INFO - Retrieved 5 chunks
+2025-12-31 23:16:45 - app - INFO - Average confidence: 0.471
+2025-12-31 23:16:45 - app - INFO - Generating test cases with Groq...
+2025-12-31 23:16:45 - generator - INFO - Generating test cases with Groq...
+2025-12-31 23:16:48 - generator - INFO - [OK] Groq response received
+2025-12-31 23:16:48 - generator - INFO - Parsed 5 test cases successfully
+2025-12-31 23:16:48 - app - INFO - Generated 5 test cases
+2025-12-31 23:16:48 - app - INFO - ============================================================

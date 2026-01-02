@@ -1,0 +1,22 @@
+# Core dependencies
+python-dotenv==1.0.0
+
+# Document processing
+pypdf==3.17.4
+python-docx==1.1.0
+Pillow==10.1.0
+pytesseract==0.3.10
+
+# Vector search and embeddings
+faiss-cpu==1.7.4
+sentence-transformers==2.2.2
+
+# Keyword search
+rank-bm25==0.2.2
+nltk==3.8.1
+
+# Groq LLM
+groq==0.4.1
+
+# Utilities
+numpy==1.24.3

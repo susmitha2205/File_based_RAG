@@ -1,0 +1,106 @@
+2025-12-30 18:34:10 - app - INFO - Initializing RAG components...
+2025-12-30 18:34:10 - chunking - INFO - TextChunker initialized: size=1000, overlap=200
+2025-12-30 18:34:10 - vector_store - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-30 18:34:21 - vector_store - INFO - VectorStore initialized
+2025-12-30 18:34:21 - retriever - INFO - HybridRetriever initialized
+2025-12-30 18:34:21 - generator - INFO - GroqGenerator initialized with model: llama-3.3-70b-versatile
+2025-12-30 18:34:21 - app - INFO - ============================================================
+2025-12-30 18:34:21 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-30 18:34:21 - app - INFO - ============================================================
+2025-12-30 18:34:21 - app - INFO - Loading existing index...
+2025-12-30 18:34:21 - vector_store - INFO - Loading index from index
+2025-12-30 18:34:44 - __main__ - INFO - Web request: Create test cases for dashboard creation
+2025-12-30 18:34:44 - app - INFO - ============================================================
+2025-12-30 18:34:44 - app - INFO - PROCESSING QUERY: Create test cases for dashboard creation
+2025-12-30 18:34:44 - app - INFO - ============================================================
+2025-12-30 18:34:44 - app - INFO - Retrieving top 5 chunks...
+2025-12-30 18:35:00 - retriever - INFO - Retrieved 5 chunks (avg score: 0.484)
+2025-12-30 18:35:00 - app - INFO - Retrieved 5 chunks
+2025-12-30 18:35:00 - app - INFO - Average confidence: 0.484
+2025-12-30 18:35:00 - app - INFO - Generating test cases with Groq...
+2025-12-30 18:35:00 - generator - INFO - Generating test cases with Groq...
+2025-12-30 18:35:02 - generator - INFO - [OK] Groq response received
+2025-12-30 18:35:02 - generator - INFO - Parsed 4 test cases successfully
+2025-12-30 18:35:02 - app - INFO - Generated 4 test cases
+2025-12-30 18:35:02 - app - INFO - ============================================================
+2025-12-30 18:35:31 - __main__ - INFO - Web request: Test cases for hotel search filters
+2025-12-30 18:35:31 - app - INFO - ============================================================
+2025-12-30 18:35:31 - app - INFO - PROCESSING QUERY: Test cases for hotel search filters
+2025-12-30 18:35:31 - app - INFO - ============================================================
+2025-12-30 18:35:31 - app - INFO - Retrieving top 5 chunks...
+2025-12-30 18:35:31 - retriever - INFO - Retrieved 5 chunks (avg score: 0.579)
+2025-12-30 18:35:31 - app - INFO - Retrieved 5 chunks
+2025-12-30 18:35:31 - app - INFO - Average confidence: 0.579
+2025-12-30 18:35:31 - app - INFO - Generating test cases with Groq...
+2025-12-30 18:35:31 - generator - INFO - Generating test cases with Groq...
+2025-12-30 18:35:33 - generator - INFO - [OK] Groq response received
+2025-12-30 18:35:33 - generator - INFO - Parsed 5 test cases successfully
+2025-12-30 18:35:33 - app - INFO - Generated 5 test cases
+2025-12-30 18:35:33 - app - INFO - ============================================================
+2025-12-30 18:39:02 - __main__ - INFO - Web request: Boundary test cases for user permissions
+2025-12-30 18:39:02 - app - INFO - ============================================================
+2025-12-30 18:39:02 - app - INFO - PROCESSING QUERY: Boundary test cases for user permissions
+2025-12-30 18:39:02 - app - INFO - ============================================================
+2025-12-30 18:39:02 - app - INFO - Retrieving top 5 chunks...
+2025-12-30 18:39:02 - retriever - INFO - Retrieved 1 chunks (avg score: 0.473)
+2025-12-30 18:39:02 - app - INFO - Retrieved 1 chunks
+2025-12-30 18:39:02 - app - INFO - Average confidence: 0.473
+2025-12-30 18:39:02 - app - INFO - Generating test cases with Groq...
+2025-12-30 18:39:02 - generator - INFO - Generating test cases with Groq...
+2025-12-30 18:39:04 - generator - INFO - [OK] Groq response received
+2025-12-30 18:39:04 - generator - INFO - Parsed 4 test cases successfully
+2025-12-30 18:39:04 - app - INFO - Generated 4 test cases
+2025-12-30 18:39:04 - app - INFO - ============================================================
+2025-12-30 18:40:05 - __main__ - INFO - Web request: Edge cases for multi-city flight booking
+2025-12-30 18:40:05 - app - INFO - ============================================================
+2025-12-30 18:40:05 - app - INFO - PROCESSING QUERY: Edge cases for multi-city flight booking
+2025-12-30 18:40:05 - app - INFO - ============================================================
+2025-12-30 18:40:05 - app - INFO - Retrieving top 5 chunks...
+2025-12-30 18:40:05 - retriever - INFO - Retrieved 5 chunks (avg score: 0.448)
+2025-12-30 18:40:05 - app - INFO - Retrieved 5 chunks
+2025-12-30 18:40:05 - app - INFO - Average confidence: 0.448
+2025-12-30 18:40:05 - app - INFO - Generating test cases with Groq...
+2025-12-30 18:40:05 - generator - INFO - Generating test cases with Groq...
+2025-12-30 18:40:09 - generator - INFO - [OK] Groq response received
+2025-12-30 18:40:09 - generator - INFO - Parsed 10 test cases successfully
+2025-12-30 18:40:09 - app - INFO - Generated 10 test cases
+2025-12-30 18:40:09 - app - INFO - ============================================================
+2025-12-30 18:40:40 - __main__ - INFO - Web request: Edge cases for multi-city flight booking
+2025-12-30 18:40:40 - app - INFO - ============================================================
+2025-12-30 18:40:40 - app - INFO - PROCESSING QUERY: Edge cases for multi-city flight booking
+2025-12-30 18:40:40 - app - INFO - ============================================================
+2025-12-30 18:40:40 - app - INFO - Retrieving top 5 chunks...
+2025-12-30 18:40:40 - retriever - INFO - Retrieved 5 chunks (avg score: 0.448)
+2025-12-30 18:40:40 - app - INFO - Retrieved 5 chunks
+2025-12-30 18:40:40 - app - INFO - Average confidence: 0.448
+2025-12-30 18:40:40 - app - INFO - Generating test cases with Groq...
+2025-12-30 18:40:40 - generator - INFO - Generating test cases with Groq...
+2025-12-30 18:40:43 - generator - INFO - [OK] Groq response received
+2025-12-30 18:40:43 - generator - INFO - Parsed 5 test cases successfully
+2025-12-30 18:40:43 - app - INFO - Generated 5 test cases
+2025-12-30 18:40:43 - app - INFO - ============================================================
+2025-12-30 21:36:51 - app - INFO - Initializing RAG components...
+2025-12-30 21:36:51 - chunking - INFO - TextChunker initialized: size=1000, overlap=200
+2025-12-30 21:36:51 - vector_store - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-12-30 21:36:56 - vector_store - INFO - VectorStore initialized
+2025-12-30 21:36:56 - retriever - INFO - HybridRetriever initialized
+2025-12-30 21:36:56 - generator - INFO - GroqGenerator initialized with model: llama-3.3-70b-versatile
+2025-12-30 21:36:56 - app - INFO - ============================================================
+2025-12-30 21:36:56 - app - INFO - STARTING DOCUMENT INGESTION
+2025-12-30 21:36:56 - app - INFO - ============================================================
+2025-12-30 21:36:56 - app - INFO - Loading existing index...
+2025-12-30 21:36:56 - vector_store - INFO - Loading index from index
+2025-12-30 21:37:31 - __main__ - INFO - Web request: Boundary test cases for user permissions
+2025-12-30 21:37:31 - app - INFO - ============================================================
+2025-12-30 21:37:31 - app - INFO - PROCESSING QUERY: Boundary test cases for user permissions
+2025-12-30 21:37:31 - app - INFO - ============================================================
+2025-12-30 21:37:31 - app - INFO - Retrieving top 5 chunks...
+2025-12-30 21:37:35 - retriever - INFO - Retrieved 1 chunks (avg score: 0.473)
+2025-12-30 21:37:35 - app - INFO - Retrieved 1 chunks
+2025-12-30 21:37:35 - app - INFO - Average confidence: 0.473
+2025-12-30 21:37:35 - app - INFO - Generating test cases with Groq...
+2025-12-30 21:37:35 - generator - INFO - Generating test cases with Groq...
+2025-12-30 21:37:37 - generator - INFO - [OK] Groq response received
+2025-12-30 21:37:37 - generator - INFO - Parsed 4 test cases successfully
+2025-12-30 21:37:37 - app - INFO - Generated 4 test cases
+2025-12-30 21:37:37 - app - INFO - ============================================================
