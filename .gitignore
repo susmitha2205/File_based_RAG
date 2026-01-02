@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+rag_env/
+sample_data/
+index/
